@@ -104,9 +104,12 @@ Thực hành thiết lập kích thước chữ, sử dụng phông chữ bên n
 
 ## 6. Đường dẫn dự án
 
-- GitHub Repository: Chờ cập nhật.
-- GitHub Pages: Chờ cập nhật sau khi triển khai.
-- [Trang chủ Lab 04](index.html).
+-
+## 6. Đường dẫn dự án
+
+- [GitHub Repository](https://github.com/longnp2409-cyber/PhatTrienUDTMDT_Buoi1)
+- [Mã nguồn CSS cơ bản](https://github.com/longnp2409-cyber/PhatTrienUDTMDT_Buoi1/tree/main/CSS-CoBan)
+- [Website Portfolio CSS Lab04](https://longnp2409-cyber.github.io/PhatTrienUDTMDT_Buoi1/CSS-CoBan/)
 
 ## 7. Hướng dẫn truy cập
 
