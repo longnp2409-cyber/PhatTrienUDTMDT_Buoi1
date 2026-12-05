@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="utf-8"/>
+    <title>Lab 10.3 - Bộ chọn nâng cao</title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.3.5/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="css/lab10.css">
+    <!-- Tải thư viện jQuery -->
+    <script src="https://code.jquery.com/jquery-3.1.1.min.js"></script>
+    <!-- Sử dụng thư viện cục bộ nếu CDN không tải được -->
+    <script>
+        window.jQuery ||
+            document.write('<script src="js/jquery-3.1.1.min.js"><\/script>');
+    </script>
+</head>
+<body class="form-body">
+<div class="form-box">
+    <h1>Đăng ký tài khoản</h1>
+    <hr>
+    <form method="get" action="#" name="sampleForm">
+        <label class="icon" for="username">Tên đăng nhập</label>
+        <input type="text" name="username" id="username"
+               placeholder="Tên đăng nhập" />
+        <label class="icon" for="email">Email</label>
+        <input type="text" name="email" id="email"
+               placeholder="Email" />
+        <label class="icon" for="pass1">Mật khẩu</label>
+        <input type="password" name="pass1" id="pass1"
+               placeholder="Mật khẩu" />
+        <label class="icon" for="pass2">Nhập lại MK</label>
+        <input type="password" name="pass2" id="pass2"
+               placeholder="Nhập lại mật khẩu" />
+        <button type="submit">
+            <i class="fa fa-reply fa-fw"></i> Đăng ký
+        </button>
+    </form>
+    <div id="errors" class="hidden"></div>
+</div>
+<script src="js/lab10-walkthrough03.js"></script>
+</body>
+</html>

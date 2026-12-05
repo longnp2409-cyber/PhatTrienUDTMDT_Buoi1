@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <title>Lab 9.8 - Kiểm tra biểu mẫu</title>
+  <link rel="stylesheet" type="text/css" href="css/lab09.css" />
+  <link rel="stylesheet" type="text/css"
+    href="https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css" />
+  <script src="js/lab09-walkthrough08.js"></script>
+</head>
+<body class="form-body">
+  <div class="form-box">
+    <h1>Đăng ký tài khoản</h1>
+    <form method="get" action="#" id="sampleForm">
+      <hr>
+      <!-- Ô nhập họ và tên -->
+      <label id="icon" for="name">
+        <i class="fa fa-user fa-fw"></i>
+      </label>
+      <input type="text" name="name" id="name" placeholder="Họ và tên" />
+      <!-- Ô nhập số điện thoại -->
+      <label id="icon" for="phone">
+        <i class="fa fa-phone fa-fw"></i>
+      </label>
+      <input type="text" name="phone" id="phone" placeholder="Số điện thoại" />
+      <!-- Ô nhập email -->
+      <label id="icon" for="email">
+        <i class="fa fa-envelope fa-fw"></i>
+      </label>
+      <input type="text" name="email" id="email" placeholder="Email" />
+      <!-- Ô nhập mật khẩu -->
+      <label id="icon" for="pass">
+        <i class="fa fa-key fa-fw"></i>
+      </label>
+      <input type="password" name="pass" id="pass" placeholder="Mật khẩu" />
+      <!-- Nút gửi biểu mẫu -->
+      <button type="submit">
+        <i class="fa fa-reply fa-fw"></i> Đăng ký
+      </button>
+    </form>
+  </div>
+  <!-- Khu vực hiển thị thông báo lỗi -->
+  <div id="errors" class="hidden">
+  </div>
+</body>
+</html>

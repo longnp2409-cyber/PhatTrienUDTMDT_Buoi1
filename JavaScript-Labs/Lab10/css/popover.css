@@ -1,0 +1,37 @@
+#preview {
+    position: absolute;
+    padding: 15px 15px 0 15px;
+    display: none;
+    background-color: #424242;
+}
+#preview p {
+    color: white; 
+    margin-top: 3px;
+    margin-bottom: 3px;
+    font-size: 1.5em;
+    text-align: center;
+}
+.gray {
+     filter: grayscale(100%);
+    -webkit-filter: grayscale(100%);
+}
+/* Cải tiến khung xem trước hình ảnh */
+#preview {
+    box-sizing: border-box;
+    max-width: calc(100vw - 20px);
+    pointer-events: none;
+}
+/* Tự điều chỉnh kích thước ảnh theo màn hình */
+#preview img {
+    display: block;
+    max-width: 100%;
+    width: auto;
+    height: auto;
+    max-height: 60vh;
+    object-fit: contain;
+}
+/* Căn giữa chú thích hình ảnh */
+#preview p {
+    text-align: center;
+    margin: 10px 0;
+}
