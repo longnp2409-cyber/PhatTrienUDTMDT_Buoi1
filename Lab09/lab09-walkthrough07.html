@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <title>Lab 9.7 - Biểu mẫu đăng ký</title>
+  <link rel="stylesheet" type="text/css" href="css/lab09.css" />
+  <link rel="stylesheet" type="text/css"
+    href="https://maxcdn.bootstrapcdn.com/font-awesome/4.4.0/css/font-awesome.min.css" />
+  <script src="js/lab09-walkthrough07.js"></script>
+</head>
+<body class="form-body">
+  <div class="form-box">
+    <h1>Đăng ký tài khoản</h1>
+    <form method="get" action="#" name="sampleForm">
+      <hr>
+      <!-- Ô nhập họ và tên -->
+      <label id="icon" for="name">
+        <i class="fa fa-user fa-fw"></i>
+      </label>
+      <input type="text" name="name" id="name" placeholder="Họ và tên" required
+        oninvalid="this.setCustomValidity('Vui lòng nhập họ và tên.')" oninput="this.setCustomValidity('')" />
+      <!-- Ô nhập số điện thoại -->
+      <label id="icon" for="phone">
+        <i class="fa fa-phone fa-fw"></i>
+      </label>
+      <input type="text" name="phone" id="phone" placeholder="Số điện thoại" required
+        oninvalid="this.setCustomValidity('Vui lòng nhập số điện thoại.')" oninput="this.setCustomValidity('')" />
+      <!-- Ô nhập địa chỉ email -->
+      <label id="icon" for="email">
+        <i class="fa fa-envelope fa-fw"></i>
+      </label>
+      <input type="text" name="email" id="email" placeholder="Email" required
+        oninvalid="this.setCustomValidity('Vui lòng nhập email.')" oninput="this.setCustomValidity('')" />
+      <!-- Ô nhập mật khẩu -->
+      <label id="icon" for="pass">
+        <i class="fa fa-key fa-fw"></i>
+      </label>
+      <input type="password" name="pass" id="pass" placeholder="Mật khẩu" required
+        oninvalid="this.setCustomValidity('Vui lòng nhập mật khẩu.')" oninput="this.setCustomValidity('')" />
+      <!-- Nút đăng ký tài khoản -->
+      <button type="submit">
+        <i class="fa fa-reply fa-fw"></i> Đăng ký
+      </button>
+    </form>
+  </div>
+</body>
+</html>
