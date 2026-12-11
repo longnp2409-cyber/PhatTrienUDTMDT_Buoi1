@@ -1,0 +1,8 @@
+figure {
+    margin: 2em;
+    padding: 1em;
+    background: #FFCC80;
+    width: 200px;
+    transform: rotate(45deg);
+    transform: skew(-20deg);
+}
