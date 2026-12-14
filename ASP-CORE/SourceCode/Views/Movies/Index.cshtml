@@ -1,0 +1,233 @@
+@model IEnumerable<_87234020044_NguyenPhiLong.Models.Movie>
+
+@{
+    ViewData["Title"] = "Long Cinema";
+}
+
+<style>
+    .lc-store {
+        background: #10251d;
+        color: #f3efe3;
+        padding: 28px;
+        border-radius: 16px;
+        margin: 20px 0;
+    }
+
+    .lc-banner {
+        background: linear-gradient(135deg, #183e2b, #10251d);
+        border: 1px solid #b89b58;
+        border-radius: 14px;
+        padding: 35px 20px;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+
+    .lc-brand {
+        color: #dfc17d;
+        font-size: clamp(30px, 5vw, 48px);
+        font-weight: 800;
+        letter-spacing: 4px;
+    }
+
+    .lc-author {
+        color: #b5c9bb;
+        font-size: 14px;
+    }
+
+    .lc-heading {
+        color: #dfc17d;
+        border-left: 4px solid #b89b58;
+        padding-left: 12px;
+        margin-bottom: 24px;
+    }
+
+    .lc-card {
+        background: #1b382b;
+        border: 1px solid #365443;
+        border-radius: 12px;
+        overflow: hidden;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        transition: transform 0.25s, box-shadow 0.25s;
+    }
+
+    .lc-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    }
+
+    .lc-poster {
+        width: 100%;
+        aspect-ratio: 2 / 3;
+        object-fit: cover;
+        background: #0d1c15;
+    }
+
+    .lc-content {
+        padding: 18px;
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+    }
+
+    .lc-title {
+        color: #f7f1e3;
+        font-size: 21px;
+        font-weight: 700;
+        margin: 12px 0;
+    }
+
+    .lc-genre {
+        color: #dfc17d;
+        font-size: 13px;
+    }
+
+    .lc-rating {
+        color: #f4ca65;
+        margin-bottom: 10px;
+    }
+
+    .lc-summary {
+        color: #c1d0c5;
+        font-size: 14px;
+        line-height: 1.6;
+    }
+
+    .lc-price {
+        color: #dfc17d;
+        font-size: 25px;
+        font-weight: bold;
+        margin-top: auto;
+        padding-top: 12px;
+    }
+
+    .lc-buy {
+        display: block;
+        background: #dfc17d;
+        color: #10251d;
+        text-align: center;
+        padding: 11px;
+        border-radius: 7px;
+        text-decoration: none;
+        font-weight: bold;
+        margin: 12px 0;
+    }
+
+    .lc-buy:hover {
+        background: #f3dba2;
+        color: #10251d;
+    }
+
+    .lc-tools a {
+        color: #b5c9bb;
+        font-size: 13px;
+        text-decoration: none;
+    }
+</style>
+
+<div class="lc-store">
+
+    <div class="lc-banner">
+        <div class="lc-brand">LONG CINEMA</div>
+
+        <p>Khám phá thế giới điện ảnh</p>
+
+        <div class="lc-author">
+            87234020044 - Nguyễn Phi Long
+            <br />
+            Phát triển ứng dụng TMĐT - UEH
+        </div>
+    </div>
+
+    <div class="d-flex justify-content-between
+                align-items-center flex-wrap mb-4">
+
+        <h2 class="lc-heading">
+            Danh sách phim
+        </h2>
+
+        <div>
+            <a asp-action="Create"
+               class="btn btn-outline-light mb-2">
+                + Thêm phim
+            </a>
+
+            <a asp-controller="Genres"
+               asp-action="Index"
+               class="btn btn-outline-light mb-2">
+                Quản lý thể loại
+            </a>
+        </div>
+    </div>
+
+    <div class="row grid-demo">
+
+        @foreach (var item in Model)
+        {
+            <div class="col-12 col-sm-6 col-lg-4 mb-4">
+
+                <article class="lc-card">
+
+                    <img src="@item.PicturePath"
+                         alt="@item.Title"
+                         class="lc-poster" />
+
+                    <div class="lc-content">
+
+                        <div class="lc-genre">
+                            @(item.GenreObj?.Name ?? "Chưa phân loại")
+                        </div>
+
+                        <h3 class="lc-title">
+                            @item.Title
+                        </h3>
+
+                        <div class="lc-rating">
+                            ★ @item.Rated / 5
+                        </div>
+
+                        <p class="lc-summary">
+                            @item.Summary
+                        </p>
+
+                        <p>
+                            Ngày phát hành:
+                            @item.ReleaseDate.ToString("dd/MM/yyyy")
+                        </p>
+
+                        <div class="lc-price">
+                            @item.Price.ToString("N0") đ
+                        </div>
+
+                        <a class="lc-buy"
+                           asp-action="AddToCart"
+                           asp-route-id="@item.ID">
+                            Mua
+                        </a>
+
+                        <div class="lc-tools">
+                            <a asp-action="Details"
+                               asp-route-id="@item.ID">
+                                Chi tiết
+                            </a>
+                            |
+                            <a asp-action="Edit"
+                               asp-route-id="@item.ID">
+                                Chỉnh sửa
+                            </a>
+                            |
+                            <a asp-action="Delete"
+                               asp-route-id="@item.ID">
+                                Xóa
+                            </a>
+                        </div>
+
+                    </div>
+                </article>
+
+            </div>
+        }
+
+    </div>
+</div>

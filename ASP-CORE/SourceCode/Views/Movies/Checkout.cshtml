@@ -1,0 +1,64 @@
+@model _87234020044_NguyenPhiLong.Models.ShippingDetail
+
+@{
+    ViewBag.Title = "Checkout";
+}
+
+<div class="p-4 my-4 rounded-3"
+     style="background:#10251d; color:#f3efe3;">
+
+    <h2 style="color:#dfc17d;">
+        LONG CINEMA - CHECKOUT
+    </h2>
+
+    <p>Vui lòng nhập thông tin để hoàn tất đơn hàng.</p>
+
+    <form asp-action="Checkout" method="post">
+
+        <div asp-validation-summary="All"
+             class="text-danger"></div>
+
+        <div class="mb-3">
+            <label asp-for="Name" class="form-label"></label>
+            <input asp-for="Name" class="form-control" />
+            <span asp-validation-for="Name"
+                  class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Email" class="form-label"></label>
+            <input asp-for="Email" class="form-control" />
+            <span asp-validation-for="Email"
+                  class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Address" class="form-label"></label>
+            <input asp-for="Address" class="form-control" />
+            <span asp-validation-for="Address"
+                  class="text-danger"></span>
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Mobile" class="form-label"></label>
+            <input asp-for="Mobile" class="form-control" />
+            <span asp-validation-for="Mobile"
+                  class="text-danger"></span>
+        </div>
+
+        <button type="submit" class="btn"
+                style="background:#dfc17d; color:#10251d;">
+            Hoàn thành
+        </button>
+
+        <a asp-action="Index"
+           class="btn btn-outline-light">
+            Tiếp tục mua hàng
+        </a>
+
+    </form>
+</div>
+
+@section Scripts {
+    @{await Html.RenderPartialAsync("_ValidationScriptsPartial");}
+}

@@ -1,0 +1,90 @@
+@model _87234020044_NguyenPhiLong.Models.HoaDon
+
+@{
+    ViewBag.Title = "Giỏ hàng";
+}
+
+<div class="p-4 my-4 rounded-3"
+     style="background:#10251d; color:#f3efe3;">
+
+    <h2 style="color:#dfc17d;">LONG CINEMA - GIỎ HÀNG</h2>
+
+    <p>Kiểm tra sản phẩm trước khi đặt hàng.</p>
+
+    <div class="table-responsive">
+        <table id="cartTable"
+               class="table table-dark table-hover align-middle">
+
+            <thead>
+                <tr>
+                    <th>Số lượng</th>
+                    <th>Sản phẩm</th>
+                    <th class="text-end">Giá</th>
+                    <th class="text-end">Thành tiền</th>
+                    <th></th>
+                </tr>
+            </thead>
+
+            <tbody>
+                @foreach (var hoaDonChiTiet in Model.ChiTietHoaDons)
+                {
+                    <tr>
+                        <td class="text-center">
+                            @hoaDonChiTiet.SoLuong
+                        </td>
+
+                        <td class="text-start">
+                            @hoaDonChiTiet.MovieObj.Title
+                        </td>
+
+                        <td class="text-end">
+                            @hoaDonChiTiet.MovieObj.Price.ToString("N0") đ
+                        </td>
+
+                        <td class="text-end">
+                            @((hoaDonChiTiet.SoLuong *
+                            hoaDonChiTiet.MovieObj.Price).ToString("N0")) đ
+                        </td>
+
+                        <td>
+                            <a class="btn btn-sm btn-outline-danger"
+                               asp-action="RemoveFromCart"
+                               asp-route-maMovies="@hoaDonChiTiet.MaMovie">
+                                Xóa
+                            </a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+
+            <tfoot>
+                <tr>
+                    <td colspan="3" class="text-end">
+                        <strong>Total - Tổng tiền:</strong>
+                    </td>
+
+                    <td class="text-end"
+                        style="color:#dfc17d; font-weight:bold;">
+                        @Model.TongTien.ToString("N0") đ
+                    </td>
+
+                    <td></td>
+                </tr>
+            </tfoot>
+
+        </table>
+    </div>
+
+    <div class="text-center mt-4">
+        <a class="btn btn-outline-light m-1"
+           asp-action="Index">
+            Tiếp tục mua hàng
+        </a>
+
+        <a class="btn m-1"
+           style="background:#dfc17d; color:#10251d;"
+           asp-action="Checkout">
+            Thanh toán
+        </a>
+    </div>
+</div>
