@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Bài thực hành Advanced Front-End buổi 2 của Nguyễn Phi Long, sinh viên UEH.">
+<title>Advanced Front-End – Buổi 2 | Nguyễn Phi Long</title>
+<style>
+:root{color-scheme:dark;--bg:#0c1917;--panel:#152823;--line:#345046;--gold:#e9cc91;--muted:#b3c6bd;--white:#f1f6f2;--green:#a2d5b1}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:system-ui,-apple-system,'Segoe UI',sans-serif;color:var(--white);background:radial-gradient(ellipse at 95% 0%,#254b3b 0%,transparent 45%),var(--bg);line-height:1.6}a{color:inherit;text-decoration:none}a:focus-visible{outline:3px solid var(--gold);outline-offset:5px}.wrap{width:min(1080px,calc(100% - 40px));margin:auto}.nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:23px 0;border-bottom:1px solid var(--line);font-size:.85rem}.brand{font-weight:800;letter-spacing:.1em;color:var(--gold)}.nav a{color:var(--muted)}.nav a:hover{color:var(--white)}.hero{display:flex;align-items:center;gap:36px;justify-content:space-between;padding:62px 0 40px}.hero-copy{flex:1}.eyebrow{font-size:.78rem;color:var(--gold);letter-spacing:.16em;text-transform:uppercase;font-weight:700;margin:0 0 12px}h1{font-size:clamp(2.3rem,6vw,4rem);line-height:1.1;letter-spacing:-.045em;margin:0 0 18px}h1 span{color:var(--green)}.intro{color:var(--muted);max-width:600px;margin:0}.profile{display:flex;align-items:center;gap:18px;background:#152823;border:1px solid var(--line);border-radius:20px;padding:20px;flex:0 1 340px}.avatar{width:94px;height:94px;flex-shrink:0;border-radius:50%;object-fit:cover;object-position:center 30%;border:3px solid var(--gold);background:#345046}.profile strong{display:block;font-size:1.12rem}.profile small{display:block;color:var(--muted);font-size:.82rem}.section-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:10px 0 18px}.section-head h2{font-size:1.4rem;margin:0}.count{color:var(--muted);font-size:.85rem}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.card{display:flex;flex-direction:column;min-height:250px;border:1px solid var(--line);background:linear-gradient(150deg,#1d352d,#13241f);border-radius:18px;padding:24px;transition:transform .2s,border-color .2s}.card:hover{transform:translateY(-5px);border-color:var(--gold)}.number{color:var(--gold);font-size:.82rem;font-weight:700;letter-spacing:.12em}.card h3{font-size:1.35rem;line-height:1.25;margin:20px 0 9px}.card p{color:var(--muted);margin:0 0 24px;font-size:.95rem}.action{margin-top:auto;display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);padding-top:16px;color:var(--green);font-weight:700;font-size:.9rem}.footer{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;border-top:1px solid var(--line);margin-top:46px;padding:22px 0 30px;color:var(--muted);font-size:.8rem}.footer a:hover{color:var(--gold)}
+@media(max-width:780px){.hero{flex-direction:column;align-items:flex-start;padding:40px 0 32px;gap:24px}.profile{flex:auto;width:100%;max-width:420px}.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:520px){.wrap{width:calc(100% - 32px)}.grid{grid-template-columns:1fr}.card{min-height:210px}.nav{font-size:.75rem}.avatar{width:76px;height:76px}.hero{padding-top:32px}}
+@media(prefers-reduced-motion:reduce){.card{transition:none}.card:hover{transform:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="nav"><span class="brand">NPL / UEH</span><a href="../index.html">← Trang chủ cá nhân</a></header>
+<main>
+<section class="hero" aria-labelledby="heading">
+<div class="hero-copy"><p class="eyebrow">Phát triển ứng dụng thương mại điện tử</p><h1 id="heading">Advanced Front-End<br><span>Buổi 2</span></h1><p class="intro">Tổng hợp các bài thực hành về hình ảnh responsive, Bootstrap và CSS Flexbox. Sinh viên thực hiện: Nguyễn Phi Long – UEH.</p></div>
+<div class="profile"><img class="avatar" src="../CSS-CoBan/assets/avatar.jpg" alt="Ảnh đại diện Nguyễn Phi Long"><div><strong>Nguyễn Phi Long</strong><small>MSSV: 87234020044</small><small>Ngành Thương mại điện tử</small><small>Đại học Kinh tế TP. Hồ Chí Minh</small></div></div>
+</section>
+<section aria-labelledby="exercises"><div class="section-head"><h2 id="exercises">Danh sách bài thực hành</h2><span class="count">03 bài</span></div>
+<div class="grid">
+<a class="card" href="./Bai1.html"><span class="number">BÀI 01 / HTML</span><h3>Responsive Images</h3><p>Hiển thị hình ảnh phù hợp với kích thước màn hình bằng HTML.</p><span class="action">Xem bài thực hành <span aria-hidden="true">→</span></span></a>
+<a class="card" href="./bootstrap1.html"><span class="number">BÀI 02 / BOOTSTRAP</span><h3>Bootstrap</h3><p>Thực hành xây dựng giao diện với thư viện Bootstrap.</p><span class="action">Xem bài thực hành <span aria-hidden="true">→</span></span></a>
+<a class="card" href="./Flexbox1.html"><span class="number">BÀI 03 / CSS</span><h3>CSS Flexbox</h3><p>Thực hành sắp xếp và căn chỉnh các thành phần giao diện bằng Flexbox.</p><span class="action">Xem bài thực hành <span aria-hidden="true">→</span></span></a>
+</div></section>
+</main>
+<footer class="footer"><span>© 2026 Nguyễn Phi Long · 87234020044</span><a href="https://github.com/longnp2409-cyber/PhatTrienUDTMDT_Buoi1/tree/main/Ad-FE-2">Mã nguồn trên GitHub ↗</a></footer>
+</div>
+</body>
+</html>
